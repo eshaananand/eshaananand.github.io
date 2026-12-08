@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- soft blob background -->
+  <path d="M46 56c28-36 88-46 136-24 42 20 64 68 50 114-14 48-62 78-114 76C66 220 22 184 16 134 12 102 26 78 46 56z" fill="#0F766E"/>
+  <!-- SMS bubble -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M62 78h132c7 0 12 5 12 12v72c0 7-5 12-12 12h-66l-30 26v-26H62c-7 0-12-5-12-12V90c0-7 5-12 12-12z"/>
+  </g>
+  <!-- rupee sign -->
+  <g fill="none" stroke="#FDE68A" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M104 102h48"/>
+    <path d="M104 120h48"/>
+    <path d="M104 102h16c14 0 22 8 22 18s-8 18-22 18h-16l34 26"/>
+  </g>
+  <!-- category dots -->
+  <g>
+    <circle cx="176" cy="150" r="6" fill="#FDE68A"/>
+    <circle cx="160" cy="150" r="6" fill="#5EEAD4"/>
+  </g>
+</svg>
