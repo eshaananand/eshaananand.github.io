@@ -86735,7 +86735,7 @@ l=!d
 if(l)B.b.H(m,B.Mh)
 k=$.bg()
 j=k.a.d
-m.push(A.dx(g,new A.LS(l?A.AM("assets/images/personal/me.png",B.jb,g,g):B.a_,g),B.r,g,g,new A.cm(j,g,g,g,g,g,B.dw),g,g,g,g,g,g,g))
+m.push(A.dx(g,new A.LS(l?A.AM("assets/images/personal/me.jpg",B.jb,g,g):B.a_,g),B.r,g,g,new A.cm(j,g,g,g,g,g,B.dw),g,g,g,g,g,g,g))
 j=t.t
 i=h.e
 i===$&&A.a()
